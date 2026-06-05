@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --deep-navy: #0A1628;
+    --deep-red: #8C1D2B;
+    --deep-red-hover: #A82335;
+    --pure-white: #FFFFFF;
+    --light-gray: #F3F4F5;
+    --medium-gray: #D1D5DB;
+    --dark-gray: #6B7280;
+    --navy-90: rgba(10, 22, 40, 0.9);
+    --navy-70: rgba(10, 22, 40, 0.7);
+    --navy-50: rgba(10, 22, 40, 0.5);
+    --red-20: rgba(140, 29, 43, 0.2);
+    --red-10: rgba(140, 29, 43, 0.1);
+    --white-70: rgba(255, 255, 255, 0.7);
+    --white-50: rgba(255, 255, 255, 0.5);
+    --white-10: rgba(255, 255, 255, 0.1);
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-gray);
+    color: var(--deep-navy);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(56px, 8vw, 120px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 0.9;
+  }
+
+  .font-h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(36px, 5vw, 72px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.0;
+  }
+
+  .font-h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(28px, 3.5vw, 48px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  .font-h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+
+  .font-overline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(10px, 0.8vw, 12px);
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  .font-nav {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(14px, 1vw, 16px);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.0;
+  }
+
+  .font-cta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(14px, 1vw, 16px);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.0;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(14px, 1.1vw, 16px);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .font-body-lg {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(16px, 1.3vw, 20px);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .font-price {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(18px, 1.5vw, 24px);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.0;
+  }
+
+  .font-product-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(16px, 1.2vw, 20px);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+
+  .font-marquee {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(80px, 12vw, 160px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.0;
+  }
+
+  .section-padding {
+    padding-top: clamp(80px, 10vw, 160px);
+    padding-bottom: clamp(80px, 10vw, 160px);
+  }
+
+  .content-max-width {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(16px, 4vw, 48px);
+    padding-right: clamp(16px, 4vw, 48px);
+  }
+}
+
+@layer utilities {
+  .text-deep-navy { color: var(--deep-navy); }
+  .text-deep-red { color: var(--deep-red); }
+  .text-dark-gray { color: var(--dark-gray); }
+  .text-white-70 { color: var(--white-70); }
+  .text-white-50 { color: var(--white-50); }
+  .bg-deep-navy { background-color: var(--deep-navy); }
+  .bg-deep-red { background-color: var(--deep-red); }
+  .bg-deep-red-hover { background-color: var(--deep-red-hover); }
+  .bg-light-gray { background-color: var(--light-gray); }
+  .bg-medium-gray { background-color: var(--medium-gray); }
+  .border-white-10 { border-color: var(--white-10); }
+  .border-medium-gray { border-color: var(--medium-gray); }
+}
